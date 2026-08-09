@@ -89,6 +89,7 @@
 <h2>Where the counts live, and for how long</h2>
 <p><strong>On your phone.</strong> The running tally sits in the app's own storage. At most seven days of unsent counts are kept; anything older is dropped rather than saved up. Uninstalling the app removes it.</p>
 <p><strong>On our side.</strong> The server adds your numbers into the totals for that day and discards the message. It keeps only totals — one row per combination of day, app version, platform, language and counter name. There is no row per message, no table of requests, no session table and no device table; there is only that one table of sums, so there is nothing that could later be joined back together.</p>
+<p>The collector runs on Cloudflare, and the totals are stored in a Cloudflare D1 database created with EU jurisdiction — meaning Cloudflare restricts both storage and processing of it to the European Union, rather than merely preferring a region.</p>
 <p>We keep those totals indefinitely, and we are being straight about why: there is nothing in them to expire. A row saying <code>quiz.q.chamomile_q1.ok = 47</code> on a given day tells you as little about a person in ten years as it does today.</p>
 
 <h2>Deleting your data — the honest answer</h2>
@@ -198,6 +199,7 @@
 <h2>Dónde viven los recuentos, y durante cuánto tiempo</h2>
 <p><strong>En tu teléfono.</strong> El recuento en curso está en el almacenamiento de la propia aplicación. Se guardan como mucho siete días sin enviar; lo más antiguo se descarta en lugar de acumularse. Al desinstalar la aplicación, desaparece.</p>
 <p><strong>En nuestro lado.</strong> El servidor suma tus números a los totales de ese día y descarta el mensaje. Solo guarda totales: una fila por cada combinación de día, versión, plataforma, idioma y nombre de contador. No hay una fila por mensaje, ni tabla de peticiones, ni de sesiones, ni de dispositivos; solo esa tabla de sumas, así que no hay nada que pueda volver a unirse más tarde.</p>
+<p>El colector se ejecuta en Cloudflare, y los totales se guardan en una base de datos D1 creada con jurisdicción de la UE: Cloudflare restringe tanto su almacenamiento como su procesamiento a la Unión Europea, no se limita a preferir una región.</p>
 <p>Conservamos esos totales indefinidamente, y somos claros sobre por qué: no hay nada en ellos que caduque. Una fila que dice <code>quiz.q.chamomile_q1.ok = 47</code> en un día concreto dirá tan poco sobre una persona dentro de diez años como dice hoy.</p>
 
 <h2>Borrar tus datos: la respuesta honesta</h2>
